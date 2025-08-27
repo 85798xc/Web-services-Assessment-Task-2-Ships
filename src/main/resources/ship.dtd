@@ -1,0 +1,12 @@
+<!ELEMENT ships (ship)*>
+        <!ELEMENT ship (id, name, model, registry, crew)>
+        <!ELEMENT id (#PCDATA)>
+        <!ELEMENT name (#PCDATA)>
+        <!ELEMENT model (#PCDATA)>
+        <!ELEMENT registry (#PCDATA)>
+        <!ELEMENT crew (crewMember)*>
+        <!ELEMENT crewMember (id, firstName, lastName, position, rank)>
+        <!ELEMENT firstName (#PCDATA)>
+        <!ELEMENT lastName (#PCDATA)>
+        <!ELEMENT position (#PCDATA)>
+        <!ELEMENT rank (#PCDATA)>

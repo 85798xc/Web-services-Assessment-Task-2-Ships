@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="create-ship-crew_member-table" author="d.dzikevic">
+        <createTable tableName="SPACESHIP_CREW_MEMBER">
+            <column name="ship_id" type="bigint">
+                <constraints referencedTableName="SPACESHIP" referencedColumnNames="id" nullable="false"
+                             foreignKeyName="ShipCrewMemberShipFk"/>
+            </column>
+            <column name="crew_member_id" type="bigint">
+                <constraints referencedTableName="CREW_MEMBER" referencedColumnNames="id" nullable="false"
+                             foreignKeyName="ShipCrewMemberCrewMemberFk"/>
+            </column>
+        </createTable>
+    </changeSet>
+
+    <changeSet id="load-ship-crew_member-data" author="d.dzikevic">
+        <loadData tableName="SPACESHIP_CREW_MEMBER" separator=";" file="ship-crew_member.csv"
+                  relativeToChangelogFile="true"/>
+    </changeSet>
+
+</databaseChangeLog>

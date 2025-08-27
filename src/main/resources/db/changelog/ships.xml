@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ships>
+    <ship>
+        <id>1</id>
+        <name>Enterprise</name>
+        <model>Galaxy-class</model>
+        <registry>NCC-1701-D</registry>
+        <manufacturer>Utopia Planitia Fleet Yards</manufacturer>
+        <yearBuilt>2363</yearBuilt>
+        <crew>
+            <id>1</id>
+            <firstName>Jean</firstName>
+            <lastName>Picard</lastName>
+            <position>Captain</position>
+            <rank>Captain</rank>
+            <age>59</age>
+            <experienceYears>30</experienceYears>
+        </crew>
+        <crew>
+            <id>2</id>
+            <firstName>William</firstName>
+            <lastName>Riker</lastName>
+            <position>First Officer</position>
+            <rank>Commander</rank>
+            <age>40</age>
+            <experienceYears>15</experienceYears>
+        </crew>
+        <crew>
+            <id>3</id>
+            <firstName>Data</firstName>
+            <lastName>Soong</lastName>
+            <position>Operations Officer</position>
+            <rank>Lieutenant Commander</rank>
+            <age>35</age>
+            <experienceYears>12</experienceYears>
+        </crew>
+        <crew>
+            <id>10</id>
+            <firstName>Dominykas</firstName>
+            <lastName>Dzikevic</lastName>
+            <position>Captain</position>
+            <rank>Captain</rank>
+            <age>33</age>
+            <experienceYears>10</experienceYears>
+        </crew>
+    </ship>
+    <ship>
+        <id>2</id>
+        <name>Voyager</name>
+        <model>Intrepid-class</model>
+        <registry>NCC-74656</registry>
+        <manufacturer>Utopia Planitia Fleet Yards</manufacturer>
+        <yearBuilt>2371</yearBuilt>
+        <crew>
+            <id>4</id>
+            <firstName>Kathryn</firstName>
+            <lastName>Janeway</lastName>
+            <position>Captain</position>
+            <rank>Captain</rank>
+            <age>52</age>
+            <experienceYears>25</experienceYears>
+        </crew>
+        <crew>
+            <id>5</id>
+            <firstName>Chako</firstName>
+            <lastName>Tay</lastName>
+            <position>First Officer</position>
+            <rank>Commander</rank>
+            <age>42</age>
+            <experienceYears>18</experienceYears>
+        </crew>
+        <crew>
+            <id>6</id>
+            <firstName>Tuvok</firstName>
+            <lastName>Pay</lastName>
+            <position>Security Officer</position>
+            <rank>Lieutenant Commander</rank>
+            <age>60</age>
+            <experienceYears>35</experienceYears>
+        </crew>
+    </ship>
+    <ship>
+        <id>3</id>
+        <name>Defiant</name>
+        <model>Defiant-class</model>
+        <registry>NX-74205</registry>
+        <manufacturer>Antares Ship Yards</manufacturer>
+        <yearBuilt>2370</yearBuilt>
+        <crew>
+            <id>7</id>
+            <firstName>Benjamin</firstName>
+            <lastName>Sisko</lastName>
+            <position>Commander</position>
+            <rank>Captain</rank>
+            <age>48</age>
+            <experienceYears>22</experienceYears>
+        </crew>
+        <crew>
+            <id>8</id>
+            <firstName>Jadzia</firstName>
+            <lastName>Dax</lastName>
+            <position>Science Officer</position>
+            <rank>Lieutenant</rank>
+            <age>29</age>
+            <experienceYears>7</experienceYears>
+        </crew>
+        <crew>
+            <id>9</id>
+            <firstName>Miles</firstName>
+            <lastName>Brien</lastName>
+            <position>Chief of Operations</position>
+            <rank>Senior Chief Petty Officer</rank>
+            <age>45</age>
+            <experienceYears>20</experienceYears>
+        </crew>
+    </ship>
+</ships>
